@@ -6,7 +6,7 @@ title: Terms of Use
 
 **Effective date:** 2026-12-25  
 **App:** AI Share Extractor  
-**Developer:** [Lisheng Guan]  
+**Developer:** Lisheng Guan
 **Contact:** [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com)
 
 These Terms of Use apply to your use of AI Share Extractor (the “App”). By downloading or using the App, you agree to these terms. If you do not agree, do not use the App.
