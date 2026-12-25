@@ -107,5 +107,5 @@ This policy may be updated when app functionality, third-party integrations, or 
 
 For privacy questions or requests, contact:
 
-**Developer:** [LEGAL_NAME_AS_SHOWN_IN_APPLE_DEVELOPER_ACCOUNT]  
+**Developer:** Lisheng Guan
 **Email:** [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com)
