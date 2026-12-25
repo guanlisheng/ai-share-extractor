@@ -94,5 +94,5 @@ These Terms are subject to applicable mandatory consumer-protection laws. Any go
 
 Questions about these Terms can be sent to:
 
-**Developer:** [LEGAL_NAME_AS_SHOWN_IN_APPLE_DEVELOPER_ACCOUNT]  
+**Developer:** Lisheng Guan  
 **Email:** [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com)
