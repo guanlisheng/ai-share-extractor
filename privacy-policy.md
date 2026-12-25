@@ -6,7 +6,7 @@ title: Privacy Policy
 
 **Effective date:** 2026-12-25  
 **App:** AI Share Extractor  
-**Developer:** [Lisheng Guan]  
+**Developer:** Lisheng Guan  
 **Contact:** [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com)
 
 AI Share Extractor helps you import conversations from supported AI-service sharing links, read and organize them, and export them from your device. This policy explains what the app processes and how that information is handled.
