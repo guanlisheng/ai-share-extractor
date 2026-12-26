@@ -1,6 +1,6 @@
 ---
 title: AI Share Extractor
-description: Save and export AI conversations from supported sharing links.
+description: Save and export AI conversations from ChatGPT, DeepSeek, Doubao, Qianwen, Yuanbao, and Antafu share links. Private, local-first iOS app; no account.
 ---
 
 # AI Share Extractor
@@ -11,12 +11,13 @@ Save conversations from supported AI sharing links, keep them in your personal l
 
 AI Share Extractor is designed around on-device storage. It does not require an account with the app developer.
 
-## Provider guides
+## Supported providers
 
-- [Save ChatGPT shared conversations on iPhone](chatgpt.md)
-- [Save DeepSeek shared conversations on iPhone](deepseek.md)
+- **ChatGPT** — public `chatgpt.com/share/…` links.
+- **DeepSeek** — public `deepseek.com/share/…` links.
+- **Doubao, Qianwen, Yuanbao, and Antafu** — public share links from the same apps.
 
-Guides for Doubao, Qianwen, Yuanbao, and Antafu are in progress.
+Provider guides: [Save ChatGPT shared conversations on iPhone](chatgpt.md) · [Save DeepSeek shared conversations on iPhone](deepseek.md). Guides for Doubao, Qianwen, Yuanbao, and Antafu are in progress.
 
 ## Help and legal
 

@@ -1,5 +1,6 @@
 ---
 title: Privacy Policy
+description: How AI Share Extractor handles imported conversations, network requests, and local storage. No account, no server, no analytics.
 ---
 
 # Privacy Policy

@@ -1,5 +1,6 @@
 ---
 title: Terms of Use
+description: Terms of Use for the AI Share Extractor iOS app, covering imports, purchases, acceptable use, and disclaimers.
 ---
 
 # Terms of Use
