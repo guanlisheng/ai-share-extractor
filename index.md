@@ -17,7 +17,7 @@ AI Share Extractor is designed around on-device storage. It does not require an 
 - **DeepSeek** — public `deepseek.com/share/…` links.
 - **Doubao, Qianwen, Yuanbao, and Antafu** — public share links from the same apps.
 
-Provider guides: [Save ChatGPT shared conversations on iPhone](chatgpt.md) · [Save DeepSeek shared conversations on iPhone](deepseek.md). Guides for Doubao, Qianwen, Yuanbao, and Antafu are in progress.
+Provider guides: [Save ChatGPT shared conversations on iPhone](chatgpt.md) · [Save DeepSeek shared conversations on iPhone](deepseek.md) · [Save Doubao (豆包) shared conversations on iPhone](doubao.md). Guides for Qianwen, Yuanbao, and Antafu are in progress.
 
 ## Help and legal
 

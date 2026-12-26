@@ -53,4 +53,4 @@ No account, no server, no analytics, no advertising SDK. Conversations are store
 }
 </script>
 
-[← Back to AI Share Extractor](index.md) · [Support](support.md) · Also see: [Save ChatGPT shared conversations on iPhone](chatgpt.md)
+[← Back to AI Share Extractor](index.md) · [Support](support.md) · Also see: [Save ChatGPT shared conversations on iPhone](chatgpt.md) · [Save Doubao (豆包) shared conversations on iPhone](doubao.md)

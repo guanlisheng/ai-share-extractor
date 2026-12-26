@@ -7,6 +7,7 @@
 - [Home](https://save.guanlisheng.com/): overview, supported providers, and legal links
 - [Save ChatGPT shared conversations on iPhone](https://save.guanlisheng.com/chatgpt.html)
 - [Save DeepSeek shared conversations on iPhone](https://save.guanlisheng.com/deepseek.html)
+- [Save Doubao (豆包) shared conversations on iPhone](https://save.guanlisheng.com/doubao.html)
 - [Privacy Policy](https://save.guanlisheng.com/privacy-policy.html)
 - [Terms of Use](https://save.guanlisheng.com/terms-of-use.html)
 - [Support](https://save.guanlisheng.com/support.html)

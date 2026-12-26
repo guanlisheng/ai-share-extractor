@@ -53,4 +53,4 @@ No account, no server, no analytics, no advertising SDK. Conversations are store
 }
 </script>
 
-[← Back to AI Share Extractor](index.md) · [Support](support.md) · Also see: [Save DeepSeek shared conversations on iPhone](deepseek.md)
+[← Back to AI Share Extractor](index.md) · [Support](support.md) · Also see: [Save DeepSeek shared conversations on iPhone](deepseek.md) · [Save Doubao (豆包) shared conversations on iPhone](doubao.md)
