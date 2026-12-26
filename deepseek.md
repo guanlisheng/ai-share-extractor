@@ -5,7 +5,7 @@ description: Turn any DeepSeek share link into a searchable, offline conversatio
 
 # Save DeepSeek shared conversations on iPhone
 
-DeepSeek share links are temporary pages, not a library. AI Share Extractor turns any `deepseek.com/share/…` link into a conversation saved on your device: readable Markdown with tables, footnotes, and code blocks, plus export to PDF, Markdown, plain text, or JSON.
+DeepSeek share links are temporary pages, not a library. AI Share Extractor turns any `chat.deepseek.com/share/…` link into a conversation saved on your device: readable Markdown with tables, footnotes, and code blocks, plus export to PDF, Markdown, plain text, or JSON.
 
 ## How it works
 
@@ -26,7 +26,9 @@ No account, no server, no analytics, no advertising SDK. Conversations are store
 ## FAQ
 
 **Is it free?** The free plan includes 10 successful imports per calendar month. A one-time Pro purchase unlocks unlimited imports.
-**Does it work with any DeepSeek link?** Only public share links (`deepseek.com/share/…`). Private chats and revoked shares are not accessible.
+
+**Does it work with any DeepSeek link?** Only public share links (`chat.deepseek.com/share/…`). Private chats and revoked shares are not accessible.
+
 **Will my conversations sync to the cloud?** No. The library is local-first; exported files live wherever you put them.
 
 <script type="application/ld+json">
@@ -42,7 +44,7 @@ No account, no server, no analytics, no advertising SDK. Conversations are store
     {
       "@type": "Question",
       "name": "Does it work with any DeepSeek link?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Only public share links at deepseek.com/share/. Private chats and revoked shares are not accessible." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Only public share links at chat.deepseek.com/share/. Private chats and revoked shares are not accessible." }
     },
     {
       "@type": "Question",

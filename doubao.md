@@ -26,7 +26,9 @@ No account, no server, no analytics, no advertising SDK. Conversations are store
 ## FAQ
 
 **Is it free?** The free plan includes 10 successful imports per calendar month. A one-time Pro purchase unlocks unlimited imports.
+
 **Does it work with any Doubao link?** Only public share links (`doubao.com/share/…` or `doubao.com/thread/…`). Private chats and revoked shares are not accessible.
+
 **Will my conversations sync to the cloud?** No. The library is local-first; exported files live wherever you put them.
 
 <script type="application/ld+json">
