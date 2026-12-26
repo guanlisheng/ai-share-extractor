@@ -1,0 +1,72 @@
+:root {
+  --accent: #4338ca;
+  --ink: #111827;
+  --muted: #6b7280;
+  --bg: #ffffff;
+  --card: #f4f6fb;
+  --line: rgba(17, 24, 39, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #a5b4fc;
+    --ink: #e5e7eb;
+    --muted: #9ca3af;
+    --bg: #0b1220;
+    --card: #141c30;
+    --line: rgba(229, 231, 235, 0.14);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+}
+a { color: var(--accent); }
+code { background: var(--card); padding: 2px 5px; border-radius: 5px; font-size: 0.9em; }
+pre { background: var(--card); padding: 14px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; }
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .inner {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+.site-header nav { margin-left: auto; display: flex; gap: 16px; }
+.site-header nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+.site-header nav a:hover { color: var(--accent); }
+main { max-width: 46rem; margin: 0 auto; padding: 32px 20px 56px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.01em; }
+h2 { font-size: 1.25rem; margin: 1.6em 0 0.5em; }
+.hero-icon { width: 96px; height: 96px; border-radius: 22px; margin-bottom: 12px; }
+.tagline { font-size: 1.05rem; color: var(--muted); margin-top: -0.4em; }
+.site-footer { border-top: 1px solid var(--line); }
+.site-footer .inner {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 18px 20px 30px;
+  color: var(--muted);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.site-footer a { color: var(--muted); text-decoration: none; }
+.site-footer a:hover { color: var(--accent); }

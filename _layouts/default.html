@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-image.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/img/og-image.png' | absolute_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | absolute_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/app-icon-180.png' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | absolute_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/favicon.png' | absolute_url }}" alt="AI Share Extractor logo">AI Share Extractor</a>
+      <nav>
+        <a href="{{ '/chatgpt.html' | relative_url }}">ChatGPT</a>
+        <a href="{{ '/deepseek.html' | relative_url }}">DeepSeek</a>
+        <a href="{{ '/support.html' | relative_url }}">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <a href="{{ '/privacy-policy.html' | relative_url }}">Privacy Policy</a>
+      <a href="{{ '/terms-of-use.html' | relative_url }}">Terms of Use</a>
+      <a href="{{ '/support.html' | relative_url }}">Support</a>
+      <span>© 2026 Lisheng Guan</span>
+    </div>
+  </footer>
+</body>
+</html>

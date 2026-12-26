@@ -5,6 +5,8 @@ description: Save and export AI conversations from supported sharing links.
 
 # AI Share Extractor
 
+<img class="hero-icon" src="{{ '/assets/img/app-icon-180.png' | relative_url }}" alt="AI Share Extractor app icon">
+
 Save conversations from supported AI sharing links, keep them in your personal library, and export them when you need them.
 
 AI Share Extractor is designed around on-device storage. It does not require an account with the app developer.
@@ -25,3 +27,16 @@ Guides for Doubao, Qianwen, Yuanbao, and Antafu are in progress.
 For support, email [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com).
 
 _Last updated: 2026-12-26_
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AI Share Extractor",
+  "operatingSystem": "iOS 17.0 or later",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://guanlisheng.com/ai-share-extractor/",
+  "description": "Save and export AI conversations from supported sharing links. Private, local-first, no account.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
