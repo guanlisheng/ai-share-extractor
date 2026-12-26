@@ -35,7 +35,7 @@ _Last updated: 2026-12-26_
   "name": "AI Share Extractor",
   "operatingSystem": "iOS 17.0 or later",
   "applicationCategory": "UtilitiesApplication",
-  "url": "https://guanlisheng.com/ai-share-extractor/",
+  "url": "https://save.guanlisheng.com/",
   "description": "Save and export AI conversations from supported sharing links. Private, local-first, no account.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }

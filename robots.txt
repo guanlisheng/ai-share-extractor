@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guanlisheng.com/ai-share-extractor/sitemap.xml
+Sitemap: https://save.guanlisheng.com/sitemap.xml

@@ -1,0 +1,23 @@
+# AI Share Extractor
+
+> AI Share Extractor is a local-first iOS app that saves public AI-platform share links (ChatGPT, DeepSeek, Doubao, Qianwen, Yuanbao, Antafu) into a private on-device library, then renders and exports them as Markdown, plain text, JSON, or PDF. No account, no server, no analytics.
+
+## Pages
+
+- [Home](https://save.guanlisheng.com/): overview, supported providers, and legal links
+- [Save ChatGPT shared conversations on iPhone](https://save.guanlisheng.com/chatgpt.html)
+- [Save DeepSeek shared conversations on iPhone](https://save.guanlisheng.com/deepseek.html)
+- [Privacy Policy](https://save.guanlisheng.com/privacy-policy.html)
+- [Terms of Use](https://save.guanlisheng.com/terms-of-use.html)
+- [Support](https://save.guanlisheng.com/support.html)
+
+## Key facts
+
+- Platform: iOS 17 or later, iPhone and iPad.
+- Price: free download with 10 successful imports per month; one-time in-app purchase (USD 4.99) removes the limit.
+- Privacy: conversations are stored only on the user's device; imports contact the provider's public share endpoint directly from the device.
+- Exports: PDF, Markdown, plain text, and JSON per conversation or for the whole library.
+
+## Optional
+
+- [Sitemap](https://save.guanlisheng.com/sitemap.xml)

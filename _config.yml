@@ -1,7 +1,6 @@
 title: AI Share Extractor
 description: Save and export AI conversations from supported sharing links. Private, local-first, no account.
-url: https://guanlisheng.com
-baseurl: /ai-share-extractor
+url: https://save.guanlisheng.com
 lang: en
 
 defaults:
