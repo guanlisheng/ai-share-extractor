@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guanlisheng.com/ai-share-extractor/sitemap.xml

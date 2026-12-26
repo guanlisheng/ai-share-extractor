@@ -9,6 +9,13 @@ Save conversations from supported AI sharing links, keep them in your personal l
 
 AI Share Extractor is designed around on-device storage. It does not require an account with the app developer.
 
+## Provider guides
+
+- [Save ChatGPT shared conversations on iPhone](chatgpt.md)
+- [Save DeepSeek shared conversations on iPhone](deepseek.md)
+
+Guides for Doubao, Qianwen, Yuanbao, and Antafu are in progress.
+
 ## Help and legal
 
 - [Privacy Policy](privacy-policy.md)
@@ -17,4 +24,4 @@ AI Share Extractor is designed around on-device storage. It does not require an 
 
 For support, email [guanlisheng@icloud.com](mailto:guanlisheng@icloud.com).
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-26_
